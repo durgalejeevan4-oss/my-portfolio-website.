@@ -1,178 +1,427 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jeevan | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeevan Durgale | Portfolio</title>
+  <meta name="description" content="Personal portfolio website for Jeevan Durgale, a first-year B.Tech AI & ML student and aspiring developer exploring Java, DSA, and Web Development.">
+  <meta property="og:title" content="Jeevan Durgale | Portfolio">
+  <meta property="og:description" content="Personal portfolio website for Jeevan Durgale, a first-year B.Tech AI & ML student and aspiring developer exploring Java, DSA, and Web Development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-    <!-- Navbar -->
-    <nav>
-        <h2 class="logo">Jeevan<span>.</span></h2>
+  <!-- Top Navigation (3-zone contract) -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-wordmark">Jeevan Durgale</a>
 
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#projects" class="nav-link">Projects</a>
+      </nav>
 
-    <!-- Home -->
-    <section id="home" class="home">
-
-        <div class="home-text">
-            <p class="intro">HELLO, WELCOME TO MY WEBSITE</p>
-
-            <h1>I'm <span>Jeevan</span></h1>
-
-            <h3>Student & Aspiring Developer</h3>
-
-            <p class="description">
-                I am a first-year student who loves technology,
-                programming and building things.
-                Currently exploring Java, DSA and Web Development.
-            </p>
-
-            <a href="#projects" class="btn">Explore My Work →</a>
-        </div>
-
-        <div class="profile">
-            <img src="myphoto.jpg" alt="My Profile">
-        </div>
-
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-        <p class="tag">GET TO KNOW ME</p>
-        <h2>About Me</h2>
-
-        <p class="about-text">
-            I am studying at Bosscoder School of Technology.
-            I enjoy learning new skills, solving coding problems
-            and working on practical projects.
-
-            My current focus is improving my programming
-            knowledge and becoming a better developer.
-        </p>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section">
-        <p class="tag">WHAT I AM LEARNING</p>
-        <h2>My Skills</h2>
-
-        <div class="skills">
-            <div class="skill">Java</div>
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">DSA</div>
-            <div class="skill">Git & GitHub</div>
-            <a href="#education">Education</a>
-        </div>
-    </section>
-
-    
-<!-- Education Section -->
-
-<section id="education" class="section">
-
-    <p class="tag">MY ACADEMIC JOURNEY</p>
-    <h2>Education</h2>
-
-    <div class="education-container">
-
-        <div class="education-card">
-            <p class="year">School Education</p>
-            <h3>Shree Swaminarayan International School</h3>
-            <p>Completed education up to Class 10th.</p>
-        </div>
-
-        <div class="education-card">
-            <p class="year">Intermediate</p>
-            <h3>Resonance College, Hyderabad</h3>
-            <p>Completed Intermediate education.</p>
-        </div>
-
-        <div class="education-card">
-            <p class="year">Currently Studying</p>
-            <h3>Bosscoder School of Technology</h3>
-            <p>B.Tech – Artificial Intelligence and Machine Learning</p>
-            <p>First Year | 2026 – Present</p>
-        </div>
-
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary header-cta">Contact</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
     </div>
 
-</section>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#contact" class="mobile-nav-link mobile-nav-cta">Contact</a>
+    </div>
+  </header>
 
-    
-
-    <!-- Projects -->
-    <section id="projects" class="section">
-        <p class="tag">MY RECENT WORK</p>
-        <h2>My Projects</h2>
-
-        <div class="projects">
-
-            <div class="project-card">
-                <p class="number">01</p>
-                <h3>Personal Portfolio</h3>
-                <p>
-                    A simple website to introduce myself
-                    and showcase my work.
-                </p>
-                <span>HTML · CSS</span>
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Student &amp; Aspiring Developer</p>
+            <h1 class="hero-title">Hi, I'm <span class="accent-text">Jeevan Durgale</span></h1>
+            <p class="hero-lead">
+              A first-year B.Tech Artificial Intelligence &amp; Machine Learning student at
+              Bosscoder School of Technology who enjoys building clean web interfaces,
+              sharpening problem-solving skills, and learning Java and Data Structures.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explore My Work</a>
+              <a href="#contact" class="btn btn-secondary">Get in Touch</a>
             </div>
-            
-
-            <div class="project-card">
-                <p class="number">02</p>
-                <h3>Java Practice</h3>
-                <p>
-                    Learning programming through
-                    coding problems and practice.
-                </p>
-                <span>Java · DSA</span>
+            <div class="hero-links" aria-label="Quick contact links">
+              <a href="https://github.com/durgalejeevan4-oss" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <a href="https://www.linkedin.com/in/jeevandurgale/" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn</a>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <a href="mailto:durgalejeevan4@gmail.com" class="text-link">durgalejeevan4@gmail.com</a>
             </div>
+          </div>
 
-            <div class="project-card">
-                <p class="number">03</p>
-                <h3>Web Development</h3>
-                <p>
-                    Building small web pages while
-                    learning HTML and CSS.
-                </p>
-                <span>HTML · CSS</span>
-            </div>
-
+          <div class="hero-media">
+            <figure class="portrait-frame">
+              <img
+                src="myphoto.jpg"
+                alt="Portrait of Jeevan Durgale"
+                referrerpolicy="no-referrer"
+                class="portrait-img"
+                onerror="this.parentElement.classList.add('img-failed')"
+              >
+              <div class="img-fallback" aria-hidden="true">
+                <span class="fallback-monogram">JD</span>
+                <span class="fallback-caption">Jeevan Durgale</span>
+              </div>
+              <figcaption class="portrait-caption">
+                <span>B.Tech AI &amp; ML</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="tabular">2026 – Present</span>
+              </figcaption>
+            </figure>
+          </div>
         </div>
+
+        <!-- Full-width overview strip below hero split -->
+        <div class="overview-strip" aria-label="Profile overview">
+          <div class="overview-item">
+            <span class="overview-label">Institution</span>
+            <span class="overview-value">Bosscoder School of Technology</span>
+          </div>
+          <div class="overview-item">
+            <span class="overview-label">Program</span>
+            <span class="overview-value">B.Tech, AI &amp; Machine Learning</span>
+          </div>
+          <div class="overview-item">
+            <span class="overview-label">Core Focus</span>
+            <span class="overview-value">Java · DSA · Web Development</span>
+          </div>
+          <div class="overview-item">
+            <span class="overview-label">Direct Contact</span>
+            <a href="tel:+917981151879" class="overview-value tabular overview-link">+91 7981151879</a>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
-        <p class="tag">LET'S CONNECT</p>
-        <h2>Have something in mind?</h2>
-        <p>Feel free to connect with me.</p>
-
-        <a href="mailto:your-email@example.com" class="btn">
-            Contact Me →
-        </a>
-
-        <div class="social">
-            <a href="https://github.com/YOUR-USERNAME">GitHub</a>
-            <a href="https://linkedin.com/">LinkedIn</a>
+    <!-- About & Skills Band -->
+    <section id="about" class="section section-about">
+      <div class="container about-skills-grid">
+        <div class="about-block">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">Building strong fundamentals one project at a time</h2>
+          <p class="body-prose">
+            I am studying at Bosscoder School of Technology, pursuing a Bachelor of Technology
+            in Artificial Intelligence and Machine Learning. I enjoy learning new concepts,
+            solving structured coding problems, and translating theory into practical web
+            projects.
+          </p>
+          <p class="body-prose">
+            Right now, my energy is focused on strengthening my core programming foundation
+            in Java, practicing Data Structures and Algorithms regularly, and crafting
+            responsive interfaces with HTML and CSS.
+          </p>
         </div>
+
+        <div id="skills" class="skills-block">
+          <p class="eyebrow">Skills &amp; Learning</p>
+          <h2 class="section-title">Tools I'm actively working with</h2>
+          <ul class="skills-list" aria-label="Technical skills">
+            <li class="skill-card">
+              <span class="skill-name">Java</span>
+              <span class="skill-meta">Core OOP &amp; Problem Solving</span>
+            </li>
+            <li class="skill-card">
+              <span class="skill-name">Data Structures &amp; Algorithms</span>
+              <span class="skill-meta">Arrays, Logic &amp; Complexity</span>
+            </li>
+            <li class="skill-card">
+              <span class="skill-name">HTML5</span>
+              <span class="skill-meta">Semantic &amp; Accessible Markup</span>
+            </li>
+            <li class="skill-card">
+              <span class="skill-name">CSS3</span>
+              <span class="skill-meta">Flexbox, Grid &amp; Responsive Design</span>
+            </li>
+            <li class="skill-card">
+              <span class="skill-name">Git &amp; GitHub</span>
+              <span class="skill-meta">Version Control &amp; Collaboration</span>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Jeevan. Built with HTML & CSS.</p>
-    </footer>
+    <!-- Education Section -->
+    <section id="education" class="section section-education">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Academic Journey</p>
+          <h2 class="section-title">Education</h2>
+        </div>
 
+        <div class="education-grid">
+          <article class="edu-card">
+            <p class="edu-period tabular">2026 – Present</p>
+            <h3 class="edu-school">Bosscoder School of Technology</h3>
+            <p class="edu-degree">B.Tech in Artificial Intelligence &amp; Machine Learning</p>
+            <p class="edu-note">First Year Undergraduate Student</p>
+          </article>
+
+          <article class="edu-card">
+            <p class="edu-period">Intermediate</p>
+            <h3 class="edu-school">Resonance College, Hyderabad</h3>
+            <p class="edu-degree">Higher Secondary Education</p>
+            <p class="edu-note">Completed Intermediate studies with a focus on core sciences and mathematics.</p>
+          </article>
+
+          <article class="edu-card">
+            <p class="edu-period">Class 10th</p>
+            <h3 class="edu-school">Shree Swaminarayan International School</h3>
+            <p class="edu-degree">Secondary School Education</p>
+            <p class="edu-note">Completed schooling up to Class 10th.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Projects &amp; Practice</h2>
+          </div>
+          <a href="https://github.com/durgalejeevan4-oss" target="_blank" rel="noopener noreferrer" class="text-link section-cta-link">
+            View GitHub profile →
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-featured" data-project-id="portfolio" tabindex="0" role="button" aria-label="Open details for Personal Portfolio">
+            <div class="project-media">
+              <img
+                src="/src/assets/images/project_portfolio_showcase_1798353084982.jpg"
+                alt="Minimalist laptop displaying a personal portfolio web layout"
+                referrerpolicy="no-referrer"
+                class="project-img"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-failed')"
+              >
+              <div class="img-fallback" aria-hidden="true">
+                <span class="fallback-monogram">01</span>
+                <span class="fallback-caption">Personal Portfolio</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-index tabular">01</p>
+              <h3 class="project-title">Personal Portfolio</h3>
+              <p class="project-desc">
+                A clean, responsive personal website designed to introduce myself, highlight my
+                academic journey, and showcase projects with accessible navigation and fast loading.
+              </p>
+              <div class="project-meta">
+                <span>HTML</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>CSS</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>JavaScript</span>
+              </div>
+              <span class="project-action">Inspect details →</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-id="java-dsa" tabindex="0" role="button" aria-label="Open details for Java Practice">
+            <div class="project-media">
+              <img
+                src="/src/assets/images/project_java_algorithms_1798353085069.jpg"
+                alt="Abstract geometric connected nodes representing data structures and algorithms"
+                referrerpolicy="no-referrer"
+                class="project-img"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-failed')"
+              >
+              <div class="img-fallback" aria-hidden="true">
+                <span class="fallback-monogram">02</span>
+                <span class="fallback-caption">Java Practice</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-index tabular">02</p>
+              <h3 class="project-title">Java Practice</h3>
+              <p class="project-desc">
+                Ongoing collection of Java exercises and algorithmic problem-solving drills
+                focused on logic building, loops, arrays, and foundational data structures.
+              </p>
+              <div class="project-meta">
+                <span>Java</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>DSA</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Problem Solving</span>
+              </div>
+              <span class="project-action">Inspect details →</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-id="web-dev" tabindex="0" role="button" aria-label="Open details for Web Development">
+            <div class="project-media">
+              <img
+                src="/src/assets/images/project_web_layouts_1798353084478.jpg"
+                alt="Architectural grid layout sketches beside a drafting pen and steel ruler"
+                referrerpolicy="no-referrer"
+                class="project-img"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-failed')"
+              >
+              <div class="img-fallback" aria-hidden="true">
+                <span class="fallback-monogram">03</span>
+                <span class="fallback-caption">Web Development</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-index tabular">03</p>
+              <h3 class="project-title">Web Development</h3>
+              <p class="project-desc">
+                Hands-on layout experiments practicing responsive CSS grids, typography hierarchy,
+                accessible navigation, and clean semantic page structure.
+              </p>
+              <div class="project-meta">
+                <span>HTML5</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>CSS Grid</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Responsive</span>
+              </div>
+              <span class="project-action">Inspect details →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <p class="eyebrow">Let's Connect</p>
+            <h2 class="section-title">Have a project, idea, or opportunity to discuss?</h2>
+            <p class="body-prose">
+              I'm always glad to connect with fellow students, developers, and mentors.
+              Reach out directly via email, phone, GitHub, or LinkedIn.
+            </p>
+            <div class="contact-cta-row">
+              <a href="mailto:durgalejeevan4@gmail.com" class="btn btn-primary">Send an Email</a>
+              <a href="tel:+917981151879" class="btn btn-secondary">Call +91 7981151879</a>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <span class="contact-label">Email</span>
+                <a href="mailto:durgalejeevan4@gmail.com" class="contact-value">durgalejeevan4@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="durgalejeevan4@gmail.com" aria-label="Copy email address">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+917981151879" class="contact-value tabular">+91 7981151879</a>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+91 7981151879" aria-label="Copy phone number">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/durgalejeevan4-oss" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/durgalejeevan4-oss</a>
+              </div>
+              <a href="https://github.com/durgalejeevan4-oss" target="_blank" rel="noopener noreferrer" class="row-link">Open →</a>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/jeevandurgale/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/jeevandurgale</a>
+              </div>
+              <a href="https://www.linkedin.com/in/jeevandurgale/" target="_blank" rel="noopener noreferrer" class="row-link">Open →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Jeevan Durgale. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="mailto:durgalejeevan4@gmail.com">Email</a>
+        <a href="https://github.com/durgalejeevan4-oss" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/jeevandurgale/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow tabular" id="project-modal-index">01</p>
+          <h2 id="project-modal-title" class="modal-title">Project Title</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="project-modal-media">
+        <img id="project-modal-img" src="" alt="" referrerpolicy="no-referrer">
+      </div>
+      <p class="body-prose" id="project-modal-summary"></p>
+      <div class="project-modal-meta" id="project-modal-stack"></div>
+      <ul class="project-modal-points" id="project-modal-highlights"></ul>
+      <div class="modal-footer">
+        <a id="project-modal-link" href="https://github.com/durgalejeevan4-oss" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on GitHub</a>
+        <button type="button" class="btn btn-secondary" data-close-modal="project-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast confirmation -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
